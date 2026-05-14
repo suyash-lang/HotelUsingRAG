@@ -1,0 +1,9 @@
+.env
+node_modules
+gitignore
+package-lock.json
+package.json
+README.md
+LICENSE
+LICENSE.txt
+LICENSE.txt
